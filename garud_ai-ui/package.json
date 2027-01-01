@@ -1,0 +1,42 @@
+{
+  "name": "rocketride_codegeass-garud_ai",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Garud AI — single-pass UAV 3D reconstruction concept app",
+  "license": "MIT",
+  "appManifest": {
+    "id": "rocketride_codegeass.garud_ai",
+    "publisher": "rocketride_codegeass",
+    "name": "Garud AI",
+    "description": "Garud AI turns single-pass UAV footage into georeferenced 3D terrain, roads, and infrastructure models using AI reconstruction workflows.",
+    "icon": "./icon.svg",
+    "readme": "./README.md",
+    "categories": [
+      "custom"
+    ],
+    "mode": "free",
+    "authenticated": false,
+    "projectId": "cb275b27-eaf2-4436-93aa-9455a9e0b112"
+  },
+  "scripts": {
+    "dev": "rsbuild dev",
+    "build": "tsc --noEmit && rsbuild build",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "rocketride": "file:../.rocketride/client/rocketride.tgz",
+    "shell": "file:../.rocketride/shell/shell.tgz"
+  },
+  "devDependencies": {
+    "@module-federation/rsbuild-plugin": "2.5.1",
+    "@rsbuild/core": "~2.0.11",
+    "@rsbuild/plugin-react": "~2.0.1",
+    "@types/node": "^20.19.41",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "react-refresh": "^0.14.2",
+    "typescript": "^5.3.0"
+  }
+}
